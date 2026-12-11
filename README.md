@@ -16,5 +16,7 @@ Open Source Contributions
 Featured Projects
 
 • RubricCheck (rubric-eval-harness): Automated LLM evaluation harness running deterministic pass/fail assertions, claim verification, and schema checks against custom grading rubrics.
+
 • TalentDesk ATS (talentdesk-ats): Full-stack Applicant Tracking System workflow application built with TypeScript and Next.js.
+
 • Message & Note Hub: Cloud-hosted Flask + SQLite REST API with Bearer-token authentication and automated 5-minute Gmail SMTP alerts.
