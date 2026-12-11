@@ -1,16 +1,20 @@
-## Hi there 👋
+Hi, I'm Emeka Ogboi
 
-<!--
-**emekaogboi-boop/emekaogboi-boop** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer based in Montreal, QC, building full-stack web applications, deterministic AI evaluation harnesses, and developer tools.
 
-Here are some ideas to get you started:
+Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+• Languages: Python, Go, TypeScript, SQL
+• Backend & Cloud: Flask, Next.js (App Router), PostgreSQL, SQLite, REST APIs
+• Testing & Quality: pytest, Go testing, ruff, golangci-lint, JSON Schema validation
+
+Open Source Contributions
+
+• srpadmanabhuni/agentest: Implemented deterministic loop-honesty checks (B13) and constructed trace fixtures to detect false-positive test claims in AI coding agents (PR #734).
+• charmbracelet/gum: Added unit test coverage for the style and table CLI subcommands (style/style_test.go, table/table_test.go) covering non-interactive formatting and flag validation (PR #1202, PR #1204).
+
+Featured Projects
+
+• RubricCheck (rubric-eval-harness): Automated LLM evaluation harness running deterministic pass/fail assertions, claim verification, and schema checks against custom grading rubrics.
+• TalentDesk ATS (talentdesk-ats): Full-stack Applicant Tracking System workflow application built with TypeScript and Next.js.
+• Message & Note Hub: Cloud-hosted Flask + SQLite REST API with Bearer-token authentication and automated 5-minute Gmail SMTP alerts.
