@@ -17,4 +17,4 @@ Software Engineer based in **Montreal, QC**, building full-stack web application
 
 - **[RubricCheck (`rubric-eval-harness`)](https://github.com):** Automated LLM evaluation harness running deterministic pass/fail assertions, claim verification, and schema checks against custom grading rubrics.
 - **[TalentDesk ATS (`talentdesk-ats`)](https://github.com):** Full-stack Applicant Tracking System workflow application built with TypeScript and Next.js.
-- **[Message & Note Hub](https://maywill2x.pythonanywhere.com/):** Cloud-hosted Flask + SQLite REST API with Bearer-token authentication and automated 5-minute Gmail SMTP alerts.
+- **[Message & Note Hub](https://pythonanywhere.com):** Cloud-hosted Flask + SQLite REST API with Bearer-token authentication and automated 5-minute Gmail SMTP alerts.
